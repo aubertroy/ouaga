@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Collection Points Visualization</title>
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="/css/app.css" />
+    
+  
+</head>
+<body>
+    <!-- Info Panel -->
+        <div id="map"></div>
+    
+    <!-- GeoServer Controls Panel -->
+    <div class="controls-panel">
+        <h3>GeoServer Collets Query</h3>
+        
+        <div class="control-group">
+            <label for="geoserver-url">GeoServer Base URL:</label>
+            <input type="text" id="geoserver-url" value="/geoserver" placeholder="http://localhost:8080/geoserver">
+        </div>
+        
+        <div class="control-group">
+            <label for="workspace">Workspace:</label>
+            <input type="text" id="workspace" value="ouaga" placeholder="workspace_name">
+        </div>
+        
+        <div class="control-group">
+            <label for="layer-name">Layer Name:</label>
+            <input type="text" id="layer-name" value="collets2" placeholder="layer_name">
+        </div>
+        
+        <div class="control-group">
+            <button onclick="testCORS()">Test CORS Connection</button>
+            <button onclick="testGeoServerDirect()">Test Direct GeoServer</button>
+            <!-- <button onclick="loadAllColletsFromUI()">Load All Collets (SELECT * FROM collets)</button> -->
+        </div>
+        
+        <div class="control-group">
+            <label for="cql-filter">CQL Filter (WHERE clause equivalent):</label>
+            <input type="text" id="cql-filter" placeholder="e.g., type='water' OR status='active'">
+            <button onclick="applyCustomFilter()">Apply Filter</button>
+        </div>
+        
+        <div class="control-group">
+            <label>Quick Filters:</label>
+            <button onclick="testColumnAvailability()">Test Available Columns</button> 
+            <!-- <button onclick="loadRecentCollets()">Recent Drilling (last 30 days)</button>
+            <button onclick="loadActiveCollets()">All Valid Holes</button>
+            <button onclick="clearMap()">Clear Map</button> -->
+        </div>
+        
+        <div class="control-group">
+            <label>Filter by Your Data:</label>
+            <button onclick="queryColletsWithCQL('')">Load All (no filter)</button>
+            <button onclick="queryColletsWithCQL('holetype IS NOT NULL')">Has Hole Type</button>
+            <button onclick="queryColletsWithCQL('max_depth > 0')">Has Depth Data</button>
+            <button onclick="queryColletsWithCQL('prospect IS NOT NULL')">Has Prospect Info</button>
+        </div>
+    </div>
+    
+    <div id="controls">
+        <label for="cutoff">Teneur minimale (g/t Au) :</label>
+        <input type="number" id="cutoff" value="0.5" step="0.1" min="0">
+        <button id="btnFilter">Afficher</button>
+   </div>
+
+
+    <!-- Info Panel -->
+    <div class="info-panel">
+        <h3>Collection Points Info</h3>
+        <div id="point-count">Total Points: 0</div>
+        <div id="selected-info">Click a marker for details</div>
+    </div>
+    
+    <!-- Legend -->
+    <!-- <div class="legend">
+        <h4>Point Types</h4>
+        <div class="legend-item">
+            <div class="legend-color" style="background-color: #3498db;"></div>
+            <span>Water Collection</span>
+        </div>
+        <div class="legend-item">
+            <div class="legend-color" style="background-color: #e74c3c;"></div>
+            <span>Waste Collection</span>
+        </div>
+        <div class="legend-item">
+            <div class="legend-color" style="background-color: #2ecc71;"></div>
+            <span>Data Collection</span>
+        </div>
+    </div>
+     -->
+    <!-- Map Container -->
+    <div id="map"></div>
+    
+        <div id="coords" style="
+            position: absolute;
+            bottom: 60px;
+            right: 10px;
+            background: rgba(255, 255, 255, 0.8);
+            padding: 6px 10px;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            border-radius: 4px;
+            box-shadow: 0 0 4px rgba(0,0,0,0.2);
+            z-index: 1000;">
+            Lat: ---, Lng: ---
+        </div>
+
+    
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <link  rel="stylesheet"  href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.css"/>
+    <link  rel="stylesheet"  href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.Default.css"/>
+    <script src="https://unpkg.com/leaflet.markercluster/dist/leaflet.markercluster.js"></script>
+    <script src="/js/initmap.js"></script>
+    <script src="/js/app.js"></script>
+    <script src="/js/au.js"></script>
+    
+
+  
+</body>
+</html>

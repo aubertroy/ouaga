@@ -1,0 +1,369 @@
+import { initBaseMap } from './initmap.js';
+import { geoServerGetInfoConfig } from './config.js';
+import { getMap, setMap, addLayer } from './mapState.js';
+
+// Variables globales
+let getInfoWMS;
+let map = getMap();
+let wmsClickHandler = null;
+let cqlFilter = "teneur_or>=.5";  // Valeur par défaut
+
+// === Fonction de création/rafraîchissement de la couche WMS ===
+function afficherCoucheWMS() {
+  console.log(`✅ Chargement WMS avec filtre: ${cqlFilter}`);
+  
+  // Supprimer l'ancienne couche et son gestionnaire d'événements
+  if (getInfoWMS) {
+    if (wmsClickHandler) {
+      getInfoWMS.off('click', wmsClickHandler);
+    }
+    map.removeLayer(getInfoWMS);
+  }
+
+let getInfoWMS;
+let map = getMap();
+
+// Gestionnaire d'événements pour la couche WMS
+let wmsClickHandler = null;
+
+function afficherCoucheWMS(data) {
+  import { initBaseMap } from './initmap.js';
+import { geoServerGetInfoConfig } from './config.js';
+import { getMap, setMap, addLayer } from './mapState.js';
+
+// Variables globales
+const map = getMap();
+let getInfoWMS = null;
+let wmsClickHandler = null;
+let cqlFilter = "teneur_or>=.5";  // Valeur par défaut
+  
+  // Supprimer l'ancienne couche et son gestionnaire d'événements
+  if (getInfoWMS) {
+    if (wmsClickHandler) {
+      getInfoWMS.off('click', wmsClickHandler);
+    }
+    map.removeLayer(getInfoWMS);
+  }
+
+    // Créer la nouvelle couche WMS
+    // Créer la nouvelle couche WMS
+    getInfoWMS = L.tileLayer.wms(geoServerGetInfoConfig.baseUrl, {
+      layers: `${geoServerGetInfoConfig.workspace}:${geoServerGetInfoConfig.layerName}`,
+      format: geoServerGetInfoConfig.format,
+      transparent: true,
+      service: geoServerGetInfoConfig.service,
+      version: geoServerGetInfoConfig.version,
+      CQL_FILTER: cqlFilter,
+      env: geoServerGetInfoConfig.env
+    });
+
+    // Ajouter la couche à la carte
+    getInfoWMS.addTo(map);
+
+    // Configurer le gestionnaire de clic
+    wmsClickHandler = async function(e) {
+      console.log("🎯 Clic sur la couche WMS");
+      await executeGetFeatureInfo(e.latlng);
+    };
+
+    // Attacher le gestionnaire de clic
+    getInfoWMS.on('click', wmsClickHandler);
+
+    // Ajouter la couche à la carte
+    getInfoWMS.addTo(map);
+
+    // Ajouter le gestionnaire de clic pour GetFeatureInfo
+    wmsClickHandler = async function(e) {
+      console.log("🎯 Clic sur la couche WMS");
+      await executeGetFeatureInfo(e.latlng);
+    };
+
+    // Activer la consultation des informations au clic sur la couche
+    getInfoWMS.on('click', wmsClickHandler);
+
+    setMap(map);
+    addLayer('getInfoWMS', getInfoWMS);
+
+}
+
+// Initialisation de la couche WMS
+//afficherCoucheWMS();
+
+// === 4️⃣ Construction de l’URL GetFeatureInfo ===
+function construireURLGetFeatureInfo(latlng) {
+  if (!map) {
+    throw new Error("La carte n'est pas initialisée");
+  }
+
+  // Obtenir les dimensions actuelles de la carte
+  const taille = map.getSize();
+  
+  // Convertir lat/lng en coordonnées pixels relatives à la carte
+  const point = map.latLngToContainerPoint(latlng);
+  
+  // Coordonnées pixels avec validation
+  let x = Math.floor(point.x);
+  let y = Math.floor(point.y);
+  
+  // Valider et ajuster les coordonnées pixels
+  x = Math.max(0, Math.min(x, taille.x - 1));
+  y = Math.max(0, Math.min(y, taille.y - 1));
+  
+  console.log("🎯 Coordonnées pixels brutes:", { point_x: point.x, point_y: point.y });
+  console.log("🎯 Coordonnées pixels ajustées:", { x, y });
+
+  // Obtenir l'étendue de la carte
+  const bounds = map.getBounds();
+  const sw = bounds.getSouthWest();
+  const ne = bounds.getNorthEast();
+  
+  console.log("🌍 Coordonnées brutes:", {
+    sw_lat: sw.lat,
+    sw_lng: sw.lng,
+    ne_lat: ne.lat,
+    ne_lng: ne.lng
+  });
+  
+  // Pour WMS 1.1.1, on utilise l'ordre minX,minY,maxX,maxY (lon,lat,lon,lat)
+  const bbox = [
+    Math.min(sw.lng, ne.lng),          // minX (longitude min)
+    Math.min(sw.lat, ne.lat),          // minY (latitude min)
+    Math.max(sw.lng, ne.lng),          // maxX (longitude max)
+    Math.max(sw.lat, ne.lat)           // maxY (latitude max)
+  ].join(',');
+  
+  // Vérification pour débogage de la BBOX
+  const [minY, minX, maxY, maxX] = bbox.split(',').map(Number);
+  console.log("📐 Validation BBOX:", {
+    deltaY: maxY - minY,  // Différence en latitude
+    deltaX: maxX - minX,  // Différence en longitude
+    aspectRatio: (maxX - minX) / (maxY - minY),  // Ratio largeur/hauteur
+    centre: {
+      lat: (minY + maxY) / 2,
+      lon: (minX + maxX) / 2
+    }
+  });
+
+  // Construire les paramètres de la requête
+  const params = new URLSearchParams({
+    SERVICE: "WMS",
+    VERSION: "1.1.1",
+    REQUEST: "GetFeatureInfo",
+    LAYERS: `${geoServerGetInfoConfig.workspace}:${geoServerGetInfoConfig.layerName}`,
+    QUERY_LAYERS: `${geoServerGetInfoConfig.workspace}:${geoServerGetInfoConfig.layerName}`,
+    BBOX: bbox,
+    FEATURE_COUNT: 1,
+    HEIGHT: taille.y,
+    WIDTH: taille.x,
+    FORMAT: "image/png",
+    INFO_FORMAT: "application/json",
+    SRS: "EPSG:4326",
+    ENV: geoServerGetInfoConfig.env,
+    X: x,
+    Y: y,
+    CQL_FILTER: cqlFilter,
+    BUFFER: 1,  // Buffer minimal
+    EXCEPTIONS: "application/vnd.ogc.se_xml"
+  });
+
+  // Logger les informations pour le débogage
+  console.log("📊 Dimensions carte:", taille);
+  console.log("📍 Point cliqué (pixels):", {x, y});
+  console.log("🗺️ BBOX:", bbox);
+  console.log("🎯 Couche:", `${geoServerGetInfoConfig.workspace}:${geoServerGetInfoConfig.layerName}`);
+  console.log("🎨 Style ENV:", geoServerGetInfoConfig.env);
+  
+  // Coordonnées géographiques du point cliqué
+  const clickLatLng = map.containerPointToLatLng([x, y]);
+  console.log("🌍 Point cliqué (géo):", {
+    lat: clickLatLng.lat,
+    lng: clickLatLng.lng
+  });
+  
+  const url = `${geoServerGetInfoConfig.baseUrl}?${params.toString()}`;
+  console.log("🔍 GetFeatureInfo URL:", url);
+  
+  return url;
+}
+
+// === 5️⃣ Événement : clic sur la carte ===
+// Fonction pour effectuer une requête GetFeatureInfo à des coordonnées spécifiques
+async function executeGetFeatureInfo(latlng) {
+  try {
+    // Vérifier si la couche WMS est active et l'afficher si nécessaire
+    if (!getInfoWMS || !map.hasLayer(getInfoWMS)) {
+      console.warn("⚠️ La couche WMS n'est pas active, activation...");
+      afficherCoucheWMS();
+      await new Promise(resolve => setTimeout(resolve, 500)); // Attendre que la couche se charge
+    }
+    const url = construireURLGetFeatureInfo(latlng);
+    const response = await fetch(url);
+    
+    // Logger les headers de la réponse
+    console.log("📨 Headers de réponse:", {
+      contentType: response.headers.get('Content-Type'),
+      contentLength: response.headers.get('Content-Length'),
+      server: response.headers.get('Server')
+    });
+    
+    // Vérifier le type de contenu
+    const contentType = response.headers.get('Content-Type');
+    
+    if (contentType && contentType.includes('xml')) {
+      // Si c'est du XML, c'est probablement une erreur
+      const text = await response.text();
+      console.error("❌ Erreur GeoServer:", text);
+      
+      // Extraire le message d'erreur du XML
+      const match = text.match(/<ServiceException[^>]*>(.*?)<\/ServiceException>/s);
+      const errorMsg = match ? match[1].trim() : "Erreur inconnue";
+      
+      L.popup()
+        .setLatLng(latlng)
+        .setContent(`<div class="error-popup">❌ ${errorMsg}</div>`)
+        .openOn(map);
+        
+      return;
+    }
+
+    // Traiter la réponse JSON
+    const data = await response.json();
+    
+    // Logger la réponse complète pour débogage
+    console.log("📦 Réponse GetFeatureInfo:", {
+      totalFeatures: data.totalFeatures,
+      numberReturned: data.numberReturned,
+      featuresLength: data.features ? data.features.length : 0,
+      crs: data.crs,
+      timeStamp: data.timeStamp
+    });
+    
+    if (!data.features || data.features.length === 0) {
+      console.warn("⚠️ Aucune donnée trouvée aux coordonnées:", latlng);
+      L.popup()
+        .setLatLng(latlng)
+        .setContent("<div>Aucune donnée trouvée à cet endroit</div>")
+        .openOn(map);
+      return;
+    }
+
+    // Créer le contenu HTML pour le popup
+    const content = data.features.map(feature => {
+      const props = feature.properties;
+      return `
+        <div class="feature-info">
+          <h4>Forage ${props.forageid || 'N/A'}</h4>
+          <p><strong>Teneur Au:</strong> ${props.teneur_or ? props.teneur_or.toFixed(2) + ' g/t' : 'N/A'}</p>
+          <p><strong>Profondeur:</strong> ${props.m_de || 'N/A'} m</p>
+        </div>
+      `;
+    }).join('<hr>');
+
+    L.popup()
+      .setLatLng(latlng)
+      .setContent(content)
+      .openOn(map);
+
+  } catch (err) {
+    console.error("❌ Erreur GetFeatureInfo:", err);
+    L.popup()
+      .setLatLng(latlng)
+      .setContent(`<div class="error-popup">❌ ${err.message}</div>`)
+      .openOn(map);
+  }
+};
+
+// === 6️⃣ Gestionnaires d'événements ===
+
+// Gestionnaire pour le bouton (seulement pour afficher/masquer la couche WMS)
+function initGetFeatureInfoButton() {
+    const button = document.getElementById('btnGetFeatureInfo');
+    if (button) {
+        button.addEventListener('click', function() {
+            // Toggle la couche WMS
+            if (getInfoWMS && map.hasLayer(getInfoWMS)) {
+                map.removeLayer(getInfoWMS);
+                button.classList.remove('active');
+                console.log("❌ Couche WMS masquée");
+            } else {
+                afficherCoucheWMS();
+                button.classList.add('active');
+                console.log("✅ Couche WMS affichée - Cliquez sur les points pour voir les détails");
+            }
+        });
+        console.log("✅ Gestionnaire bouton WMS initialisé");
+    }
+
+// Gestionnaire pour le bouton GetFeatureInfo
+function initGetFeatureInfoButton() {
+    const button = document.getElementById('btnGetFeatureInfo');
+    if (button) {
+        // Ajouter du style pour le bouton actif
+        const style = document.createElement('style');
+        style.textContent = `
+            #btnGetFeatureInfo.active {
+                background-color: #4CAF50;
+                color: white;
+            }
+            #btnGetFeatureInfo {
+                transition: background-color 0.3s;
+            }
+        `;
+        document.head.appendChild(style);
+
+        button.addEventListener('click', function() {
+            // Toggle l'état du GetFeatureInfo
+            getFeatureInfoEnabled = !getFeatureInfoEnabled;
+            button.classList.toggle('active');
+            
+            if (getFeatureInfoEnabled) {
+                map.getContainer().style.cursor = 'crosshair';
+                console.log("✅ GetFeatureInfo activé - Cliquez sur un point");
+            } else {
+                map.getContainer().style.cursor = '';
+                console.log("❌ GetFeatureInfo désactivé");
+            }
+        });
+        console.log("✅ Gestionnaire GetFeatureInfo initialisé");
+    } else {
+        console.error("❌ Bouton GetFeatureInfo non trouvé");
+    }
+}
+
+// Fonction pour mettre à jour le filtre
+function updateCQLFilter(newFilter) {
+    cqlFilter = newFilter;
+    afficherCoucheWMS();
+    console.log(`✅ Filtre mis à jour: ${cqlFilter}`);
+}
+
+// Création des éléments d'interface
+function createFilterUI() {
+    const filtreInput = document.createElement("input");
+    filtreInput.type = "text";
+    filtreInput.value = cqlFilter;
+    filtreInput.placeholder = "Ex: au>=10 AND au<=20";
+    filtreInput.style = "position:absolute;top:10px;left:10px;z-index:1000;padding:5px;width:220px;";
+
+    const boutonMaj = document.createElement("button");
+    boutonMaj.innerText = "Mettre à jour le filtre";
+    boutonMaj.style = "position:absolute;top:10px;left:240px;z-index:1000;padding:5px;";
+
+    document.body.appendChild(filtreInput);
+    document.body.appendChild(boutonMaj);
+
+    boutonMaj.onclick = function () {
+        cqlFilter = filtreInput.value.trim();
+        afficherCoucheWMS();
+    };
+}
+
+// Initialisation au chargement
+document.addEventListener('DOMContentLoaded', () => {
+    console.log("➡️ Initialisation de l'interface");
+    createFilterUI();
+    initGetFeatureInfoButton();
+});
+
+// Export des fonctions nécessaires
+export { updateCQLFilter };

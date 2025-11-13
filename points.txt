@@ -1,0 +1,12 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","id":"collets2.fid-6181c844_199d373cc6f_-53f9","geometry":
+{"type":"Point","coordinates":[-9.99,11.59]},"geometry_name":"wkb_geometry","properties":
+{"id2":10566,"jeux":113057,"forageid":"KIR0009","utm_east":392379,"utm_north":1281535,"utm_rl":426,"coortxt":"POINT (-9.98711892310049 11.591188495458979)","polygone":"Polygone"}},
+{"type":"Feature","id":"collets2.fid-6181c844_199d373cc6f_-53f8","geometry":{"type":"Point","coordinates":[-9.98,11.59]},"geometry_name":"wkb_geometry","properties":
+{"id2":10568,"jeux":113057,"forageid":"KIR0011","utm_east":392618,"utm_north":1281667,"utm_rl":413,"coortxt":"POINT (-9.984931180953728 11.592389552732847)","polygone":"Polygone"}},
+{"type":"Feature","id":"collets2.fid-6181c844_199d373cc6f_-53f7","geometry":{"type":"Point","coordinates":[-10.02,11.61]},"geometry_name":"wkb_geometry","properties":
+{"id2":4729,"jeux":113057,"forageid":"DWR0058","utm_east":388706,"utm_north":1283600,"utm_rl":427,"coortxt":"POINT (-10.020872522890297 11.609743687564889)","polygone":"Polygone"}},
+{"type":"Feature","id":"collets2.fid-6181c844_199d373cc6f_-53f6","geometry":{"type":"Point","coordinates":[-10.02,11.61]},"geometry_name":"wkb_geometry","properties":
+{"id2":4730,"jeux":113057,"forageid":"DWR0059","utm_east":388656,"utm_north":1283513,"utm_rl":422,"coortxt":"POINT (-10.021328247112084 11.608955395443159)","polygone":"Polygone"}},
+{"type":"Feature","id":"collets2.fid-6181c844_199d373cc6f_-53f5","geometry":{"type":"Point","coordinates":[-10.02,11.61]},"geometry_name":"wkb_geometry","properties":
+{"id2":4731,"jeux":113057,"forageid":"DWR0060","utm_east":388606,"utm_north":1283427,"utm_rl":420,"coortxt":"POINT (-10.021784001818551 11.608176144964339)","polygone":"Polygone"}}],
+"totalFeatures":20934,"numberMatched":20934,"numberReturned":5,"timeStamp":"2025-10-11T13:33:40.019Z","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:EPSG::4326"}}}

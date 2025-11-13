@@ -1,0 +1,18 @@
+server {
+    listen 80;
+    server_name ouaga.local localhost;
+    
+    root /var/www/ouaga;
+    index index.html;
+    
+    location / {
+        try_files $uri $uri/ =404;
+    }
+    
+    # Optional: API endpoint for your Python backend
+    location /api/ {
+        proxy_pass http://localhost:5000/;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+    }
+}

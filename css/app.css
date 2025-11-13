@@ -1,0 +1,165 @@
+body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        
+        #map {
+            height: 100vh;
+            width: 100%;
+        }
+        
+        .info-panel {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+            min-width: 250px;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        
+        .controls-panel {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+            min-width: 300px;
+        }
+        
+        .control-group {
+            margin-bottom: 15px;
+        }
+        
+        .control-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        
+        .control-group input, 
+        .control-group select, 
+        .control-group button {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        
+        .control-group button {
+            background: #007cba;
+            color: white;
+            cursor: pointer;
+            margin-top: 5px;
+        }
+        
+        .control-group button:hover {
+            background: #005a87;
+        }
+        
+        .status {
+            background: #f0f8ff;
+            padding: 10px;
+            border-radius: 4px;
+            border-left: 4px solid #007cba;
+            margin-top: 10px;
+        }
+        
+        .geoserver-popup {
+            max-width: 300px;
+        }
+        
+        .geoserver-popup h4 {
+            margin: 0 0 10px 0;
+            color: #007cba;
+        }
+        
+        .legend {
+            position: absolute;
+            bottom: 30px;
+            right: 10px;
+            background: white;
+            padding: 10px;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+        
+        .legend-item {
+            display: flex;
+            align-items: center;
+            margin: 5px 0;
+        }
+        
+        .legend-color {
+            width: 20px;
+            height: 20px;
+            margin-right: 10px;
+            border-radius: 50%;
+        }
+
+        /* GeoServer marker styles */
+        .geoserver-marker {
+            background-color: #dc3545 !important; /* Red color */
+            /* border: 2px solid #ffffff !important; */
+            border-radius: 50% !important; 
+            /* box-shadow: 0 2px 4px rgba(220, 53, 69, 0.3) !important; */
+        }
+
+        .geoserver-marker:hover {
+            background-color: #c82333 !important; /* Darker red on hover */
+            transform: scale(1.1);
+            transition: all 0.2s ease;
+        }
+
+        /* Red dot marker for drilling data */
+        .leaflet-marker-icon.red-dot-marker {
+            background-color: #dc3545;
+            /* border: 3px solid #ffffff; */
+            border-radius: 25%;
+            width: 4px !important;
+            height: 4px !important;
+            margin-left: -2px !important;
+            margin-top: -2px !important;
+            /* box-shadow: 0 2px 6px rgba(220, 53, 69, 0.4); */
+        }
+
+        /* Custom red circle marker for collets data */
+        .collet-marker {
+            width: 8px;
+            height: 8px;
+            background: radial-gradient(circle, #dc3545, #a71e2a);
+            border-radius: 50%; 
+            display: block;
+            position: relative;
+        }
+
+        .collet-marker::before {
+            content: '';
+            position: absolute;
+            top: 2px;
+            left: 2px;
+            right: 2px;
+            bottom: 2px;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+        }
+
+        #controls {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: white;
+            padding: 8px 12px;
+            border-radius: 8px;
+            box-shadow: 0 0 4px rgba(0,0,0,0.3);
+            z-index: 1000;
+    }

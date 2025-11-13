@@ -1,0 +1,3115 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "collets.1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10805674,
+          11.73830741
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "100",
+        "holetype": "RC",
+        "max_depth": 61,
+        "utm_east": 379256,
+        "utm_north": 1297854,
+        "utm_rl": 440,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": "KTO",
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.10805673653255 11.738307407288922)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10794742,
+          11.73804561
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "101",
+        "holetype": "RC",
+        "max_depth": 67,
+        "utm_east": 379268,
+        "utm_north": 1297825,
+        "utm_rl": 433,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.10794741628569 11.738045613372371)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10812753,
+          11.73788216
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "102",
+        "holetype": "RC",
+        "max_depth": 64,
+        "utm_east": 379248,
+        "utm_north": 1297807,
+        "utm_rl": 434,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.108127527546214 11.737882159155303)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10835839,
+          11.73847804
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "103",
+        "holetype": "RC",
+        "max_depth": 69,
+        "utm_east": 379223,
+        "utm_north": 1297873,
+        "utm_rl": 449,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.108358385778766 11.738478035316732)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10866287,
+          11.73844069
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "104",
+        "holetype": "RC",
+        "max_depth": 69,
+        "utm_east": 379190,
+        "utm_north": 1297869,
+        "utm_rl": 459,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.108662874760952 11.7384406861956)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10883061,
+          11.73839483
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "105",
+        "holetype": "RC",
+        "max_depth": 70,
+        "utm_east": 379172,
+        "utm_north": 1297864,
+        "utm_rl": 464,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.10883060951458 11.738394825440176)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10922048,
+          11.73814014
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "106",
+        "holetype": "RC",
+        "max_depth": 50,
+        "utm_east": 379129,
+        "utm_north": 1297836,
+        "utm_rl": 464,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.109220482448739 11.738140136679338)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10946304,
+          11.73775943
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "107",
+        "holetype": "RC",
+        "max_depth": 57,
+        "utm_east": 379102,
+        "utm_north": 1297794,
+        "utm_rl": 465,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.109463037586957 11.737759431574162)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10822393,
+          11.73812592
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "108",
+        "holetype": "RC",
+        "max_depth": 69,
+        "utm_east": 379238,
+        "utm_north": 1297834,
+        "utm_rl": 440,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.108223929680745 11.738125919110239)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10748047,
+          11.7383006
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "109",
+        "holetype": "RC",
+        "max_depth": 90,
+        "utm_east": 379319,
+        "utm_north": 1297853,
+        "utm_rl": 427,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.107480466226956 11.738300599208726)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10702224,
+          11.7386731
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "110",
+        "holetype": "RC",
+        "max_depth": 65,
+        "utm_east": 379369,
+        "utm_north": 1297894,
+        "utm_rl": 412,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.107022242350794 11.738673096481174)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10672043,
+          11.73869235
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "111",
+        "holetype": "RC",
+        "max_depth": 75,
+        "utm_east": 379402,
+        "utm_north": 1297896,
+        "utm_rl": 409,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.10672043332252 11.738692349522784)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10652553,
+          11.73882873
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "112",
+        "holetype": "RC",
+        "max_depth": 67,
+        "utm_east": 379423,
+        "utm_north": 1297911,
+        "utm_rl": 409,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.106525531334976 11.738828734246827)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10628887,
+          11.73884773
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "113",
+        "holetype": "RC",
+        "max_depth": 80,
+        "utm_east": 379449,
+        "utm_north": 1297913,
+        "utm_rl": 409,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.106288869714451 11.738847734570701)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10575567,
+          11.73905776
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "114",
+        "holetype": "RC",
+        "max_depth": 81,
+        "utm_east": 379507,
+        "utm_north": 1297936,
+        "utm_rl": 404,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.105755671129261 11.739057764308468)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10539517,
+          11.73908629
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "115",
+        "holetype": "RC",
+        "max_depth": 92,
+        "utm_east": 379546,
+        "utm_north": 1297939,
+        "utm_rl": 404,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.105395172778371 11.739086285095839)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10714149,
+          11.73820245
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "116",
+        "holetype": "RC",
+        "max_depth": 75,
+        "utm_east": 379356,
+        "utm_north": 1297842,
+        "utm_rl": 426,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.107141485869604 11.738202450780054)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10731507,
+          11.7380119
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "117",
+        "holetype": "DDH",
+        "max_depth": 126,
+        "utm_east": 379337,
+        "utm_north": 1297821,
+        "utm_rl": 427,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.107315066516225 11.73801189634472)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10668688,
+          11.7383308
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "118",
+        "holetype": "DDH",
+        "max_depth": 107,
+        "utm_east": 379405,
+        "utm_north": 1297856,
+        "utm_rl": 425,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.106686875837156 11.7383307996485)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10659798,
+          11.73835827
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "119",
+        "holetype": "DDH",
+        "max_depth": 115,
+        "utm_east": 379415,
+        "utm_north": 1297859,
+        "utm_rl": 422,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.106597979640485 11.738358269894059)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10893285,
+          11.73803275
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "120",
+        "holetype": "DDH",
+        "max_depth": 72,
+        "utm_east": 379160,
+        "utm_north": 1297824,
+        "utm_rl": 460,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.108932849609838 11.738032749112035)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10921397,
+          11.73788699
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "121",
+        "holetype": "DDH",
+        "max_depth": 48,
+        "utm_east": 379130,
+        "utm_north": 1297808,
+        "utm_rl": 460,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.10921396504583 11.737886986280486)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.23",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10943056,
+          11.73766914
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "122",
+        "holetype": "DDH",
+        "max_depth": 70,
+        "utm_east": 379106,
+        "utm_north": 1297784,
+        "utm_rl": 464,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.109430561219652 11.737669137766874)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.24",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10616377,
+          11.73854079
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "123",
+        "holetype": "DDH",
+        "max_depth": 125,
+        "utm_east": 379462,
+        "utm_north": 1297879,
+        "utm_rl": 416,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.106163771868008 11.738540790949211)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10481008,
+          11.73916993
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "125",
+        "holetype": "RC",
+        "max_depth": 95,
+        "utm_east": 379610,
+        "utm_north": 1297948,
+        "utm_rl": 397,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.104810084704562 11.739169925881235)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10480175,
+          11.73915187
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "126",
+        "holetype": "RC",
+        "max_depth": 74,
+        "utm_east": 379611,
+        "utm_north": 1297946,
+        "utm_rl": 396,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.104801754532463 11.739151874087256)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.27",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10458882,
+          11.73936971
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "127",
+        "holetype": "RC",
+        "max_depth": 64,
+        "utm_east": 379634,
+        "utm_north": 1297970,
+        "utm_rl": 394,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.104588823647768 11.739369705313722)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.28",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.107696,
+          11.73804659
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "128",
+        "holetype": "RC",
+        "max_depth": 106,
+        "utm_east": 379295,
+        "utm_north": 1297825,
+        "utm_rl": 430,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.107696002235043 11.738046588005927)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.29",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10786422,
+          11.73789222
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "129",
+        "holetype": "RC",
+        "max_depth": 91,
+        "utm_east": 379277,
+        "utm_north": 1297808,
+        "utm_rl": 431,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.107864221360343 11.737892222030146)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.30",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10833366,
+          11.73779998
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "130",
+        "holetype": "RC",
+        "max_depth": 79,
+        "utm_east": 379225,
+        "utm_north": 1297798,
+        "utm_rl": 434,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.108333655520834 11.73779998186796)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.31",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10846426,
+          11.7381069
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "132",
+        "holetype": "RC",
+        "max_depth": 80,
+        "utm_east": 379211,
+        "utm_north": 1297832,
+        "utm_rl": 444,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.10846426068662 11.738106903013506)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.32",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.10865281,
+          11.73798863
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "LEROKARTA",
+        "hole_id": "133",
+        "holetype": "RC",
+        "max_depth": 90,
+        "utm_east": 379191,
+        "utm_north": 1297819,
+        "utm_rl": 449,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Lero",
+        "date_started": "1996-01-01Z",
+        "date_completed": "1996-01-01Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.108652810388726 11.737988625711216)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.33",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.04055847,
+          11.70913789
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0001",
+        "holetype": "AC",
+        "max_depth": 71,
+        "utm_east": 386600,
+        "utm_north": 1294600,
+        "utm_rl": 448,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-18Z",
+        "date_completed": "2004-03-18Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.040558470469129 11.70913789000114)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.34",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03963827,
+          11.70841786
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0002",
+        "holetype": "AC",
+        "max_depth": 77,
+        "utm_east": 386700,
+        "utm_north": 1294520,
+        "utm_rl": 439,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-18Z",
+        "date_completed": "2004-03-18Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.039638272821268 11.708417855574217)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.35",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.04055035,
+          11.70696779
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0003",
+        "holetype": "AC",
+        "max_depth": 62,
+        "utm_east": 386600,
+        "utm_north": 1294360,
+        "utm_rl": 442,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-18Z",
+        "date_completed": "2004-03-18Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.040550354522875 11.706967792645205)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.36",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.04054748,
+          11.70619922
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0004",
+        "holetype": "AC",
+        "max_depth": 86,
+        "utm_east": 386600,
+        "utm_north": 1294275,
+        "utm_rl": 438,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-19Z",
+        "date_completed": "2004-03-19Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.040547480511291 11.706199216418309)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.37",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.04054349,
+          11.70513225
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0005",
+        "holetype": "AC",
+        "max_depth": 62,
+        "utm_east": 386600,
+        "utm_north": 1294157,
+        "utm_rl": 423,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-19Z",
+        "date_completed": "2004-03-19Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.040543491041712 11.705132251704557)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.38",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.04054224,
+          11.70479769
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0006",
+        "holetype": "AC",
+        "max_depth": 65,
+        "utm_east": 386600,
+        "utm_north": 1294120,
+        "utm_rl": 423,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-19Z",
+        "date_completed": "2004-03-19Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.040542240186477 11.704797694955669)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.39",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.04053954,
+          11.70407433
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0007",
+        "holetype": "AC",
+        "max_depth": 65,
+        "utm_east": 386600,
+        "utm_north": 1294040,
+        "utm_rl": 420,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-19Z",
+        "date_completed": "2004-03-19Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.040539535765417 11.704074328985033)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.40",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.04053683,
+          11.70335096
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0008",
+        "holetype": "AC",
+        "max_depth": 62,
+        "utm_east": 386600,
+        "utm_north": 1293960,
+        "utm_rl": 417,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-19Z",
+        "date_completed": "2004-03-19Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.040536831523218 11.703350962977336)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.431",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.06306045,
+          11.73820708
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "BANKO",
+        "hole_id": "BA10_2",
+        "holetype": "RC",
+        "max_depth": 50,
+        "utm_east": 384160,
+        "utm_north": 1297824,
+        "utm_rl": 422,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": null,
+        "date_started": "2001-11-13Z",
+        "date_completed": "2001-11-13Z",
+        "drillcompany": null,
+        "coortxt": "POINT (-10.063060448492907 11.738207075185867)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.41",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.04053413,
+          11.7026276
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0009",
+        "holetype": "AC",
+        "max_depth": 56,
+        "utm_east": 386600,
+        "utm_north": 1293880,
+        "utm_rl": 415,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-20Z",
+        "date_completed": "2004-03-20Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.040534127459882 11.702627596932581)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.42",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.04053142,
+          11.70190423
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0010",
+        "holetype": "AC",
+        "max_depth": 69,
+        "utm_east": 386600,
+        "utm_north": 1293800,
+        "utm_rl": 412,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-20Z",
+        "date_completed": "2004-03-20Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.040531423575406 11.701904230850777)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.43",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.04052872,
+          11.70118086
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0011",
+        "holetype": "AC",
+        "max_depth": 66,
+        "utm_east": 386600,
+        "utm_north": 1293720,
+        "utm_rl": 408,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-20Z",
+        "date_completed": "2004-03-20Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.040528719869787 11.701180864731915)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.44",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.04052602,
+          11.7004575
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0012",
+        "holetype": "AC",
+        "max_depth": 68,
+        "utm_east": 386600,
+        "utm_north": 1293640,
+        "utm_rl": 406,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-20Z",
+        "date_completed": "2004-03-20Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.040526016343023 11.700457498576005)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.45",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.04052331,
+          11.69973413
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0013",
+        "holetype": "AC",
+        "max_depth": 80,
+        "utm_east": 386600,
+        "utm_north": 1293560,
+        "utm_rl": 401,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-22Z",
+        "date_completed": "2004-03-22Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.040523312995113 11.699734132383048)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.46",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.04052061,
+          11.69901077
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0014",
+        "holetype": "AC",
+        "max_depth": 77,
+        "utm_east": 386600,
+        "utm_north": 1293480,
+        "utm_rl": 395,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-22Z",
+        "date_completed": "2004-03-22Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.040520609826052 11.699010766153043)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.47",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.04051791,
+          11.6982874
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0015",
+        "holetype": "AC",
+        "max_depth": 65,
+        "utm_east": 386600,
+        "utm_north": 1293400,
+        "utm_rl": 393,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-22Z",
+        "date_completed": "2004-03-22Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.040517906835841 11.698287399885997)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.48",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.0405152,
+          11.69756403
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0016",
+        "holetype": "AC",
+        "max_depth": 77,
+        "utm_east": 386600,
+        "utm_north": 1293320,
+        "utm_rl": 398,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-22Z",
+        "date_completed": "2004-03-22Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.040515204024477 11.697564033581909)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.49",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.0369013,
+          11.71258719
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0017",
+        "holetype": "AC",
+        "max_depth": 68,
+        "utm_east": 387000,
+        "utm_north": 1294980,
+        "utm_rl": 442,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-22Z",
+        "date_completed": "2004-03-22Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.036901298869441 11.712587189316526)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.50",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03689793,
+          11.71168298
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0018",
+        "holetype": "AC",
+        "max_depth": 80,
+        "utm_east": 387000,
+        "utm_north": 1294880,
+        "utm_rl": 441,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-23Z",
+        "date_completed": "2004-03-23Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.036897927893451 11.711682981289789)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.51",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03689459,
+          11.71078782
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0019",
+        "holetype": "AC",
+        "max_depth": 83,
+        "utm_east": 387000,
+        "utm_north": 1294781,
+        "utm_rl": 431,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-23Z",
+        "date_completed": "2004-03-23Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.03689459090158 11.710787815286244)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.52",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03689253,
+          11.71023625
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0020",
+        "holetype": "AC",
+        "max_depth": 68,
+        "utm_east": 387000,
+        "utm_north": 1294720,
+        "utm_rl": 428,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-23Z",
+        "date_completed": "2004-03-23Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.036892534911193 11.7102362483265)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.53",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03688984,
+          11.70951288
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0021",
+        "holetype": "AC",
+        "max_depth": 83,
+        "utm_east": 387000,
+        "utm_north": 1294640,
+        "utm_rl": 426,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-23Z",
+        "date_completed": "2004-03-23Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.036889838687445 11.709512881789246)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.54",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03688714,
+          11.70878952
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0022",
+        "holetype": "AC",
+        "max_depth": 80,
+        "utm_east": 387000,
+        "utm_north": 1294560,
+        "utm_rl": 423,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-23Z",
+        "date_completed": "2004-03-23Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.036887142641948 11.708789515214923)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.55",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03688445,
+          11.70806615
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0023",
+        "holetype": "AC",
+        "max_depth": 83,
+        "utm_east": 387000,
+        "utm_north": 1294480,
+        "utm_rl": 421,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-23Z",
+        "date_completed": "2004-03-23Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.036884446774698 11.708066148603528)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.56",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03688175,
+          11.70734278
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0024",
+        "holetype": "AC",
+        "max_depth": 77,
+        "utm_east": 387000,
+        "utm_north": 1294400,
+        "utm_rl": 419,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-24Z",
+        "date_completed": "2004-03-24Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.036881751085696 11.70734278195507)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.57",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03687906,
+          11.70661942
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0025",
+        "holetype": "AC",
+        "max_depth": 74,
+        "utm_east": 387000,
+        "utm_north": 1294320,
+        "utm_rl": 418,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-24Z",
+        "date_completed": "2004-03-24Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.036879055574937 11.706619415269543)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.58",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.0368767,
+          11.70598647
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0026",
+        "holetype": "AC",
+        "max_depth": 88,
+        "utm_east": 387000,
+        "utm_north": 1294250,
+        "utm_rl": 417,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-24Z",
+        "date_completed": "2004-03-24Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.036876697149236 11.705986469389307)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.59",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03687367,
+          11.70517268
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0027",
+        "holetype": "AC",
+        "max_depth": 86,
+        "utm_east": 387000,
+        "utm_north": 1294160,
+        "utm_rl": 415,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-24Z",
+        "date_completed": "2004-03-24Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.036873665088139 11.705172681787312)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.60",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03687097,
+          11.70444931
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0028",
+        "holetype": "AC",
+        "max_depth": 83,
+        "utm_east": 387000,
+        "utm_north": 1294080,
+        "utm_rl": 413,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-25Z",
+        "date_completed": "2004-03-25Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.036870970112098 11.704449314990608)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.61",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03686828,
+          11.70372595
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0029",
+        "holetype": "AC",
+        "max_depth": 83,
+        "utm_east": 387000,
+        "utm_north": 1294000,
+        "utm_rl": 410,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-25Z",
+        "date_completed": "2004-03-25Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.036868275314291 11.703725948156846)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.62",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03686558,
+          11.70300258
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0030",
+        "holetype": "AC",
+        "max_depth": 77,
+        "utm_east": 387000,
+        "utm_north": 1293920,
+        "utm_rl": 408,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-25Z",
+        "date_completed": "2004-03-25Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.036865580694718 11.703002581286036)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.63",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03686289,
+          11.70227921
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0031",
+        "holetype": "AC",
+        "max_depth": 95,
+        "utm_east": 387000,
+        "utm_north": 1293840,
+        "utm_rl": 405,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-25Z",
+        "date_completed": "2004-03-25Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.036862886253372 11.702279214378168)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.64",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03686019,
+          11.70155585
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0032",
+        "holetype": "AC",
+        "max_depth": 63,
+        "utm_east": 387000,
+        "utm_north": 1293760,
+        "utm_rl": 397,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-25Z",
+        "date_completed": "2004-03-25Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.036860191990259 11.701555847433253)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.65",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.0368575,
+          11.70083248
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0033",
+        "holetype": "AC",
+        "max_depth": 81,
+        "utm_east": 387000,
+        "utm_north": 1293680,
+        "utm_rl": 398,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-28Z",
+        "date_completed": "2004-03-28Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.036857497905368 11.70083248045129)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.66",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.0368548,
+          11.70010911
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0034",
+        "holetype": "AC",
+        "max_depth": 95,
+        "utm_east": 387000,
+        "utm_north": 1293600,
+        "utm_rl": 397,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-28Z",
+        "date_completed": "2004-03-28Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.036854803998702 11.700109113432282)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.67",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03685211,
+          11.69938575
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0035",
+        "holetype": "AC",
+        "max_depth": 65,
+        "utm_east": 387000,
+        "utm_north": 1293520,
+        "utm_rl": 394,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-28Z",
+        "date_completed": "2004-03-28Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.03685211027026 11.699385746376235)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.68",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03684942,
+          11.69866238
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0036",
+        "holetype": "AC",
+        "max_depth": 70,
+        "utm_east": 387000,
+        "utm_north": 1293440,
+        "utm_rl": 393,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-28Z",
+        "date_completed": "2004-03-28Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.036849416720035 11.698662379283142)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.69",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03690062,
+          11.71240635
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0037",
+        "holetype": "AC",
+        "max_depth": 65,
+        "utm_east": 387000,
+        "utm_north": 1294960,
+        "utm_rl": 442,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-28Z",
+        "date_completed": "2004-03-28Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.036900624651961 11.712406347715815)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.70",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03322791,
+          11.71169625
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0038",
+        "holetype": "AC",
+        "max_depth": 62,
+        "utm_east": 387400,
+        "utm_north": 1294880,
+        "utm_rl": 418,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-28Z",
+        "date_completed": "2004-03-28Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.03322791022261 11.711696245739832)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.71",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03322522,
+          11.71097288
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0039",
+        "holetype": "AC",
+        "max_depth": 71,
+        "utm_east": 387400,
+        "utm_north": 1294800,
+        "utm_rl": 416,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-28Z",
+        "date_completed": "2004-03-28Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.033225223182541 11.71097287843507)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.72",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03322254,
+          11.71024951
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0040",
+        "holetype": "AC",
+        "max_depth": 73,
+        "utm_east": 387400,
+        "utm_north": 1294720,
+        "utm_rl": 415,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-28Z",
+        "date_completed": "2004-03-28Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.033222536320094 11.710249511093242)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.73",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03321985,
+          11.70952614
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0041",
+        "holetype": "AC",
+        "max_depth": 45,
+        "utm_east": 387400,
+        "utm_north": 1294640,
+        "utm_rl": 414,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-28Z",
+        "date_completed": "2004-03-28Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.03321984963527 11.709526143714346)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.74",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03321716,
+          11.70880278
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0042",
+        "holetype": "AC",
+        "max_depth": 56,
+        "utm_east": 387400,
+        "utm_north": 1294560,
+        "utm_rl": 413,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-28Z",
+        "date_completed": "2004-03-28Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.033217163128066 11.708802776298382)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.75",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03321448,
+          11.70807941
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0043",
+        "holetype": "AC",
+        "max_depth": 86,
+        "utm_east": 387400,
+        "utm_north": 1294480,
+        "utm_rl": 412,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-28Z",
+        "date_completed": "2004-03-28Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.033214476798479 11.708079408845352)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.76",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03321179,
+          11.70735604
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0044",
+        "holetype": "AC",
+        "max_depth": 71,
+        "utm_east": 387400,
+        "utm_north": 1294400,
+        "utm_rl": 411,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-28Z",
+        "date_completed": "2004-03-28Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.033211790646508 11.707356041355261)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.77",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.0332091,
+          11.70663267
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0045",
+        "holetype": "AC",
+        "max_depth": 76,
+        "utm_east": 387400,
+        "utm_north": 1294320,
+        "utm_rl": 409,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-28Z",
+        "date_completed": "2004-03-28Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.033209104672151 11.706632673828109)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.78",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03320642,
+          11.70590931
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0046",
+        "holetype": "AC",
+        "max_depth": 73,
+        "utm_east": 387400,
+        "utm_north": 1294240,
+        "utm_rl": 408,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-28Z",
+        "date_completed": "2004-03-28Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.033206418875404 11.705909306263901)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.79",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03320373,
+          11.70518594
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0047",
+        "holetype": "AC",
+        "max_depth": 62,
+        "utm_east": 387400,
+        "utm_north": 1294160,
+        "utm_rl": 406,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-28Z",
+        "date_completed": "2004-03-28Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.033203733256265 11.705185938662636)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.80",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03320105,
+          11.70446257
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0048",
+        "holetype": "AC",
+        "max_depth": 62,
+        "utm_east": 387400,
+        "utm_north": 1294080,
+        "utm_rl": 405,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-28Z",
+        "date_completed": "2004-03-28Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.033201047814734 11.704462571024314)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.81",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03319836,
+          11.7037392
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0049",
+        "holetype": "AC",
+        "max_depth": 69,
+        "utm_east": 387400,
+        "utm_north": 1294000,
+        "utm_rl": 403,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-29Z",
+        "date_completed": "2004-03-29Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.033198362550808 11.703739203348944)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.82",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03319568,
+          11.70301584
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0050",
+        "holetype": "AC",
+        "max_depth": 80,
+        "utm_east": 387400,
+        "utm_north": 1293920,
+        "utm_rl": 402,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-29Z",
+        "date_completed": "2004-03-29Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.033195677464482 11.703015835636528)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.83",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03319299,
+          11.70229247
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0051",
+        "holetype": "AC",
+        "max_depth": 77,
+        "utm_east": 387400,
+        "utm_north": 1293840,
+        "utm_rl": 400,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-29Z",
+        "date_completed": "2004-03-29Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.033192992555756 11.702292467887055)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.84",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03319031,
+          11.7015691
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0052",
+        "holetype": "AC",
+        "max_depth": 71,
+        "utm_east": 387400,
+        "utm_north": 1293760,
+        "utm_rl": 399,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-29Z",
+        "date_completed": "2004-03-29Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.033190307824629 11.701569100100548)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.85",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03318762,
+          11.70084573
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0053",
+        "holetype": "AC",
+        "max_depth": 65,
+        "utm_east": 387400,
+        "utm_north": 1293680,
+        "utm_rl": 397,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-29Z",
+        "date_completed": "2004-03-29Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.033187623271095 11.700845732276989)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.86",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03318494,
+          11.70012236
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0054",
+        "holetype": "AC",
+        "max_depth": 62,
+        "utm_east": 387400,
+        "utm_north": 1293600,
+        "utm_rl": 398,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-29Z",
+        "date_completed": "2004-03-29Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.033184938895159 11.700122364416393)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.87",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.03318246,
+          11.69945325
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0055",
+        "holetype": "AC",
+        "max_depth": 60,
+        "utm_east": 387400,
+        "utm_north": 1293526,
+        "utm_rl": 406,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-29Z",
+        "date_completed": "2004-03-29Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.033182456005527 11.699453249112366)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.88",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.02956324,
+          11.7131562
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0056",
+        "holetype": "AC",
+        "max_depth": 71,
+        "utm_east": 387800,
+        "utm_north": 1295040,
+        "utm_rl": 414,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-30Z",
+        "date_completed": "2004-03-30Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.029563243641757 11.713156199353509)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.89",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.02956057,
+          11.71243283
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0057",
+        "holetype": "AC",
+        "max_depth": 92,
+        "utm_east": 387800,
+        "utm_north": 1294960,
+        "utm_rl": 413,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-30Z",
+        "date_completed": "2004-03-30Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.02956056578793 11.712432831284223)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.90",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.02955789,
+          11.71170946
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0058",
+        "holetype": "AC",
+        "max_depth": 74,
+        "utm_east": 387800,
+        "utm_north": 1294880,
+        "utm_rl": 412,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-30Z",
+        "date_completed": "2004-03-30Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.029557888111107 11.711709463177863)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.91",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.02955568,
+          11.71111268
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0059",
+        "holetype": "AC",
+        "max_depth": 71,
+        "utm_east": 387800,
+        "utm_north": 1294814,
+        "utm_rl": 411,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-31Z",
+        "date_completed": "2004-03-31Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.029555679160969 11.711112684462217)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.92",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.02955253,
+          11.71026273
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0060",
+        "holetype": "AC",
+        "max_depth": 65,
+        "utm_east": 387800,
+        "utm_north": 1294720,
+        "utm_rl": 409,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-31Z",
+        "date_completed": "2004-03-31Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.02955253328844 11.710262726853943)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.93",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.02954986,
+          11.70953936
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0061",
+        "holetype": "AC",
+        "max_depth": 71,
+        "utm_east": 387800,
+        "utm_north": 1294640,
+        "utm_rl": 408,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-31Z",
+        "date_completed": "2004-03-31Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.029549856142596 11.709539358636386)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.94",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.02954718,
+          11.70881599
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0062",
+        "holetype": "AC",
+        "max_depth": 59,
+        "utm_east": 387800,
+        "utm_north": 1294560,
+        "utm_rl": 407,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-31Z",
+        "date_completed": "2004-03-31Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.02954717917374 11.708815990381764)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.95",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.0295445,
+          11.70809262
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0063",
+        "holetype": "AC",
+        "max_depth": 68,
+        "utm_east": 387800,
+        "utm_north": 1294480,
+        "utm_rl": 406,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-03-31Z",
+        "date_completed": "2004-03-31Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.029544502381873 11.708092622090081)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.96",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.02954183,
+          11.70736925
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0064",
+        "holetype": "AC",
+        "max_depth": 77,
+        "utm_east": 387800,
+        "utm_north": 1294400,
+        "utm_rl": 405,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-04-01Z",
+        "date_completed": "2004-04-01Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.029541825766991 11.707369253761341)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.97",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.02953915,
+          11.70664589
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0065",
+        "holetype": "AC",
+        "max_depth": 62,
+        "utm_east": 387800,
+        "utm_north": 1294320,
+        "utm_rl": 404,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-04-01Z",
+        "date_completed": "2004-04-01Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.029539149329089 11.706645885395544)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.98",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.02953647,
+          11.70592252
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0066",
+        "holetype": "AC",
+        "max_depth": 61,
+        "utm_east": 387800,
+        "utm_north": 1294240,
+        "utm_rl": 403,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-04-01Z",
+        "date_completed": "2004-04-01Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.029536473068168 11.705922516992697)",
+        "polygone": "Polygone"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "collets.99",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.0295338,
+          11.70519915
+        ]
+      },
+      "geometry_name": "wkb_geometry",
+      "properties": {
+        "dataset": "SOLABE",
+        "hole_id": "AMR0067",
+        "holetype": "AC",
+        "max_depth": 33,
+        "utm_east": 387800,
+        "utm_north": 1294160,
+        "utm_rl": 402,
+        "xysurvmethod": null,
+        "depth_cored": null,
+        "validation_geologist": null,
+        "precollar_depth": null,
+        "prospect": "Amina South",
+        "date_started": "2004-04-01Z",
+        "date_completed": "2004-04-01Z",
+        "drillcompany": "WADS",
+        "coortxt": "POINT (-10.029533796984229 11.705199148552794)",
+        "polygone": "Polygone"
+      }
+    }
+  ],
+  "totalFeatures": 20934,
+  "numberMatched": 20934,
+  "numberReturned": 100,
+  "timeStamp": "2025-09-27T13:12:39.766Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

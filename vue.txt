@@ -1,0 +1,5 @@
+{
+    "url": "http://localhost:8080/geoserver/wfs?service=WFS&version=1.0.0&request=GetFeature&typeName=ouaga%3Avw_teneurs_au&outputFormat=application%2Fjson&srsName=EPSG%3A4326&maxFeatures=1000&CQL_FILTER=teneur_or%20%3E%3D%200.5",
+    "totalFeatures": 1000,
+    "firstFeature": "PF22"
+}

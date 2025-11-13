@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Collection Points Visualization</title>
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        
+        #map {
+            height: 100vh;
+            width: 100%;
+        }
+        
+        .info-panel {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+            min-width: 250px;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        
+        .controls-panel {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+            min-width: 300px;
+        }
+        
+        .control-group {
+            margin-bottom: 15px;
+        }
+        
+        .control-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        
+        .control-group input, 
+        .control-group select, 
+        .control-group button {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        
+        .control-group button {
+            background: #007cba;
+            color: white;
+            cursor: pointer;
+            margin-top: 5px;
+        }
+        
+        .control-group button:hover {
+            background: #005a87;
+        }
+        
+        .status {
+            background: #f0f8ff;
+            padding: 10px;
+            border-radius: 4px;
+            border-left: 4px solid #007cba;
+            margin-top: 10px;
+        }
+        
+        .geoserver-popup {
+            max-width: 300px;
+        }
+        
+        .geoserver-popup h4 {
+            margin: 0 0 10px 0;
+            color: #007cba;
+        }
+        
+        .legend {
+            position: absolute;
+            bottom: 30px;
+            right: 10px;
+            background: white;
+            padding: 10px;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+        
+        .legend-item {
+            display: flex;
+            align-items: center;
+            margin: 5px 0;
+        }
+        
+        .legend-color {
+            width: 20px;
+            height: 20px;
+            margin-right: 10px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <!-- Info Panel -->
+        <div id="map"></div>
+    
+    <!-- GeoServer Controls Panel -->
+    <div class="controls-panel">
+        <h3>GeoServer Collets Query</h3>
+        
+        <div class="control-group">
+            <label for="geoserver-url">GeoServer Base URL:</label>
+            <input type="text" id="geoserver-url" value="/geoserver" placeholder="http://localhost:8080/geoserver">
+        </div>
+        
+        <div class="control-group">
+            <label for="workspace">Workspace:</label>
+            <input type="text" id="workspace" value="ouaga" placeholder="workspace_name">
+        </div>
+        
+        <div class="control-group">
+            <label for="layer-name">Layer Name:</label>
+            <input type="text" id="layer-name" value="collets" placeholder="layer_name">
+        </div>
+        
+        <div class="control-group">
+            <button onclick="testCORS()">Test CORS Connection</button>
+            <button onclick="testGeoServerDirect()">Test Direct GeoServer</button>
+            <button onclick="loadAllColletsFromUI()">Load All Collets (SELECT * FROM collets)</button>
+        </div>
+        
+        <div class="control-group">
+            <label for="cql-filter">CQL Filter (WHERE clause equivalent):</label>
+            <input type="text" id="cql-filter" placeholder="e.g., type='water' OR status='active'">
+            <button onclick="applyCustomFilter()">Apply Filter</button>
+        </div>
+        
+        <div class="control-group">
+            <label>Quick Filters:</label>
+            <button onclick="testColumnAvailability()">Test Available Columns</button>
+            <button onclick="loadRecentCollets()">Recent Drilling (last 30 days)</button>
+            <button onclick="loadActiveCollets()">All Valid Holes</button>
+            <button onclick="clearMap()">Clear Map</button>
+        </div>
+        
+        <div class="control-group">
+            <label>Filter by Your Data:</label>
+            <button onclick="queryColletsWithCQL('')">Load All (no filter)</button>
+            <button onclick="queryColletsWithCQL('holetype IS NOT NULL')">Has Hole Type</button>
+            <button onclick="queryColletsWithCQL('max_depth > 0')">Has Depth Data</button>
+            <button onclick="queryColletsWithCQL('prospect IS NOT NULL')">Has Prospect Info</button>
+        </div>
+    </div>
+    
+    <!-- Info Panel -->
+    <div class="info-panel">
+        <h3>Collection Points Info</h3>
+        <div id="point-count">Total Points: 0</div>
+        <div id="selected-info">Click a marker for details</div>
+    </div>
+    
+    <!-- Legend -->
+    <div class="legend">
+        <h4>Point Types</h4>
+        <div class="legend-item">
+            <div class="legend-color" style="background-color: #3498db;"></div>
+            <span>Water Collection</span>
+        </div>
+        <div class="legend-item">
+            <div class="legend-color" style="background-color: #e74c3c;"></div>
+            <span>Waste Collection</span>
+        </div>
+        <div class="legend-item">
+            <div class="legend-color" style="background-color: #2ecc71;"></div>
+            <span>Data Collection</span>
+        </div>
+    </div>
+    
+    <!-- Map Container -->
+    <div id="map"></div>
+    
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    
+    <script>
+        // Initialize map centered on Léro, Guinea
+        const map = L.map('map').setView([10.3967, -11.5283], 12);
+        
+        // Add OpenStreetMap tiles
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '© OpenStreetMap contributors'
+        }).addTo(map);
+        
+        // GeoServer configuration (moved to top to avoid initialization errors)
+        const geoServerConfig = {
+            baseUrl: '/api',  // Use local API endpoint
+            workspace: 'ouaga',
+            layerName: 'collets',
+            outputFormat: 'application/json'
+        };
+        
+        // Define colors for different collection types
+        const typeColors = {
+            water: '#3498db',
+            waste: '#e74c3c',
+            data: '#2ecc71'
+        };
+        
+        // Function to create custom markers
+        function createMarker(point) {
+            const color = typeColors[point.type] || '#95a5a6';
+            const opacity = point.status === 'active' ? 1.0 : 0.6;
+            
+            return L.circleMarker([point.lat, point.lng], {
+                color: '#ffffff',
+                fillColor: color,
+                fillOpacity: opacity,
+                weight: 2,
+                radius: 8
+            });
+        }
+        
+        // Update sample collection points data for Guinea location
+        const collectionPoints = [
+            {
+                id: 1,
+                name: "Point de collecte Léro Centre",
+                lat: 10.3967,
+                lng: -11.5283,
+                type: "water",
+                description: "Point de collecte d'eau principal",
+                status: "active"
+            },
+            {
+                id: 2,
+                name: "Station Léro Nord",
+                lat: 10.4100,
+                lng: -11.5200,
+                type: "waste",
+                description: "Collecte des déchets solides",
+                status: "active"
+            },
+            {
+                id: 3,
+                name: "Centre de données Léro Sud",
+                lat: 10.3800,
+                lng: -11.5400,
+                type: "data",
+                description: "Collecte de données environnementales",
+                status: "maintenance"
+            },
+            {
+                id: 4,
+                name: "Point Léro Est",
+                lat: 10.4000,
+                lng: -11.5100,
+                type: "water",
+                description: "Point de collecte d'eau secondaire",
+                status: "active"
+            },
+            {
+                id: 5,
+                name: "Station Léro Ouest",
+                lat: 10.3900,
+                lng: -11.5500,
+                type: "waste",
+                description: "Collecte sélective des déchets",
+                status: "inactive"
+            }
+        ];
+        
+        // Add markers to map
+        let markers = [];
+        collectionPoints.forEach(point => {
+            const marker = createMarker(point);
+            
+            // Create popup content
+            const popupContent = `
+                <div>
+                    <h4>${point.name}</h4>
+                    <p><strong>Type:</strong> ${point.type}</p>
+                    <p><strong>Status:</strong> ${point.status}</p>
+                    <p><strong>Description:</strong> ${point.description}</p>
+                    <p><strong>Coordinates:</strong> ${point.lat.toFixed(4)}, ${point.lng.toFixed(4)}</p>
+                </div>
+            `;
+            
+            marker.bindPopup(popupContent);
+            
+            // Add click event
+            marker.on('click', function() {
+                document.getElementById('selectedPoint').textContent = point.name;
+            });
+            
+            marker.addTo(map);
+            markers.push(marker);
+        });
+        
+        // Update total points counter
+        document.getElementById('totalPoints').textContent = collectionPoints.length;
+        
+        // Add scale control
+        L.control.scale().addTo(map);
+        
+        // Optional: Add search functionality
+        function searchPoints(query) {
+            const results = collectionPoints.filter(point => 
+                point.name.toLowerCase().includes(query.toLowerCase()) ||
+                point.type.toLowerCase().includes(query.toLowerCase())
+            );
+            
+            // Clear existing markers
+            markers.forEach(marker => map.removeLayer(marker));
+            
+            // Add filtered markers
+            results.forEach(point => {
+                const marker = createMarker(point);
+                const popupContent = `
+                    <div>
+                        <h4>${point.name}</h4>
+                        <p><strong>Type:</strong> ${point.type}</p>
+                        <p><strong>Status:</strong> ${point.status}</p>
+                        <p><strong>Description:</strong> ${point.description}</p>
+                    </div>
+                `;
+                marker.bindPopup(popupContent);
+                marker.addTo(map);
+            });
+        }
+        
+        // Test functions for debugging CORS issues
+        async function testCORS() {
+            try {
+                updateInfoPanel('Testing CORS connection to GeoServer...');
+                const response = await fetch('http://localhost:8080/geoserver/web/', {
+                    mode: 'cors'
+                });
+                console.log('CORS test response:', response);
+                updateInfoPanel(`CORS test: ${response.ok ? 'SUCCESS' : 'FAILED'} (${response.status})`);
+            } catch (error) {
+                console.error('CORS test error:', error);
+                updateInfoPanel(`CORS test FAILED: ${error.message}`);
+            }
+        }
+        
+        async function testGeoServerDirect() {
+            const testUrl = 'http://localhost:8080/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeName=ouaga:collets&outputFormat=application/json&maxFeatures=1';
+            try {
+                updateInfoPanel('Testing direct GeoServer WFS...');
+                console.log('Testing URL:', testUrl);
+                
+                const response = await fetch(testUrl);
+                console.log('Direct test response:', response);
+                
+                if (response.ok) {
+                    const data = await response.json();
+                    console.log('Direct test data:', data);
+                    updateInfoPanel(`Direct test SUCCESS: ${data.features ? data.features.length : 0} features received`);
+                } else {
+                    updateInfoPanel(`Direct test FAILED: HTTP ${response.status}`);
+                }
+            } catch (error) {
+                console.error('Direct test error:', error);
+                updateInfoPanel(`Direct test FAILED: ${error.message}`);
+            }
+        }
+        
+        // Function to query GeoServer WFS for collets data via local API
+        async function loadColletsFromGeoServer(cqlFilter = null) {
+            try {
+                // Construct API request URL
+                const params = new URLSearchParams({
+                    max_features: 100  // Limit response size
+                });
+                
+                // Add CQL filter if provided
+                if (cqlFilter && cqlFilter.trim()) {
+                    params.append('cql_filter', cqlFilter);
+                }
+                
+                const url = `${geoServerConfig.baseUrl}/collets?${params.toString()}`;
+                
+                console.log('Requesting API URL:', url);
+                updateInfoPanel('Loading collets data via API...');
+                
+                const response = await fetch(url, {
+                    method: 'GET',
+                    headers: {
+                        'Accept': 'application/json',
+                        'Content-Type': 'application/json'
+                    }
+                });
+                
+                console.log('API Response status:', response.status);
+                
+                if (!response.ok) {
+                    const errorText = await response.text();
+                    console.error('API Response error text:', errorText);
+                    throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+                }
+                
+                const geoJsonData = await response.json();
+                console.log('Received API data:', geoJsonData);
+                
+                // Check for API error
+                if (geoJsonData.error) {
+                    throw new Error(geoJsonData.error);
+                }
+                
+                // Clear existing markers
+                markers.forEach(marker => map.removeLayer(marker));
+                markers = [];
+                
+                // Process GeoJSON features and add to map
+                if (geoJsonData.features && geoJsonData.features.length > 0) {
+                    geoJsonData.features.forEach(feature => {
+                        const coordinates = feature.geometry.coordinates;
+                        const properties = feature.properties;
+                        
+                        // Create marker from GeoJSON feature
+                        const marker = L.marker([coordinates[1], coordinates[0]]);
+                        
+                        // Create popup content with all properties
+                        let popupContent = '<div class="geoserver-popup">';
+                        popupContent += `<h4>Collet ID: ${properties.id || 'N/A'}</h4>`;
+                        
+                        // Display all properties
+                        Object.keys(properties).forEach(key => {
+                            if (key !== 'id') {
+                                popupContent += `<p><strong>${key}:</strong> ${properties[key] || 'N/A'}</p>`;
+                            }
+                        });
+                        
+                        popupContent += '</div>';
+                        
+                        marker.bindPopup(popupContent);
+                        marker.addTo(map);
+                        markers.push(marker);
+                    });
+                    
+                    updateInfoPanel(`Loaded ${geoJsonData.features.length} collets from GeoServer`);
+                    
+                    // Fit map to show all markers
+                    if (markers.length > 0) {
+                        const group = new L.featureGroup(markers);
+                        map.fitBounds(group.getBounds().pad(0.1));
+                    }
+                } else {
+                    updateInfoPanel('No collets data found');
+                }
+                
+            } catch (error) {
+                console.error('Error loading collets from GeoServer:', error);
+                
+                // Provide specific error messages for common issues
+                let errorMessage = 'Error loading data: ';
+                if (error.message.includes('CORS')) {
+                    errorMessage += 'CORS policy error - GeoServer may need CORS configuration';
+                } else if (error.message.includes('Failed to fetch')) {
+                    errorMessage += 'Network error - check if GeoServer is running on localhost:8080';
+                } else if (error.message.includes('404')) {
+                    errorMessage += 'Layer not found - check workspace and layer name';
+                } else if (error.message.includes('500')) {
+                    errorMessage += 'Server error - check GeoServer logs';
+                } else {
+                    errorMessage += error.message;
+                }
+                
+                updateInfoPanel(errorMessage);
+            }
+        }
+        
+        // Function to execute custom SQL-like queries via CQL filters
+        async function queryColletsWithCQL(cqlExpression) {
+            await loadColletsFromGeoServer(cqlExpression);
+        }
+        
+        // Function to load all collets (equivalent to SELECT * FROM collets)
+        async function loadAllCollets() {
+            await loadColletsFromGeoServer();
+        }
+        
+        // Function to update info panel
+        function updateInfoPanel(message) {
+            const infoPanel = document.querySelector('.info-panel');
+            if (infoPanel) {
+                const statusDiv = infoPanel.querySelector('.status') || document.createElement('div');
+                statusDiv.className = 'status';
+                statusDiv.innerHTML = `<p><strong>Status:</strong> ${message}</p>`;
+                if (!infoPanel.querySelector('.status')) {
+                    infoPanel.appendChild(statusDiv);
+                }
+            }
+        }
+        
+        // UI interaction functions
+        function loadAllColletsFromUI() {
+            updateConfigFromUI();
+            loadAllCollets();
+        }
+        
+        function applyCustomFilter() {
+            updateConfigFromUI();
+            const cqlFilter = document.getElementById('cql-filter').value.trim();
+            if (cqlFilter) {
+                queryColletsWithCQL(cqlFilter);
+            } else {
+                loadAllCollets();
+            }
+        }
+        
+        function loadRecentCollets() {
+            updateConfigFromUI();
+            // Use your actual date fields from collets table
+            const thirtyDaysAgo = new Date();
+            thirtyDaysAgo.setDate(thirtyDaysAgo.getDate() - 30);
+            const dateString = thirtyDaysAgo.toISOString().split('T')[0];
+            queryColletsWithCQL(`date_completed >= '${dateString}' OR date_started >= '${dateString}'`);
+        }
+        
+        function loadActiveCollets() {
+            updateConfigFromUI();
+            // Use actual fields from your collets table - all holes with valid hole_id
+            queryColletsWithCQL("hole_id IS NOT NULL AND hole_id != ''");
+        }
+        
+        // Function to test what columns are available
+        async function testColumnAvailability() {
+            updateConfigFromUI();
+            try {
+                // Try a simple query to see what columns exist
+                const params = new URLSearchParams({
+                    service: 'WFS',
+                    version: '2.0.0',
+                    request: 'DescribeFeatureType',
+                    typeName: `${geoServerConfig.workspace}:${geoServerConfig.layerName}`
+                });
+                
+                const url = `${geoServerConfig.baseUrl}/wfs?${params.toString()}`;
+                const response = await fetch(url);
+                const xmlText = await response.text();
+                
+                console.log('Available columns schema:', xmlText);
+                updateInfoPanel('Check browser console for available columns schema');
+                
+                // Also try a simple GetFeature to see actual data structure
+                await loadAllCollets();
+                
+            } catch (error) {
+                console.error('Error testing columns:', error);
+                updateInfoPanel(`Error testing columns: ${error.message}`);
+            }
+        }
+        
+        function clearMap() {
+            markers.forEach(marker => map.removeLayer(marker));
+            markers = [];
+            updateInfoPanel('Map cleared');
+            document.getElementById('point-count').textContent = 'Total Points: 0';
+        }
+        
+        function updateConfigFromUI() {
+            geoServerConfig.baseUrl = document.getElementById('geoserver-url').value.trim() || '/geoserver';
+            geoServerConfig.workspace = document.getElementById('workspace').value.trim() || 'ouaga';
+            geoServerConfig.layerName = document.getElementById('layer-name').value.trim() || 'collets';
+        }
+        
+        // Initialize the application
+        function initializeApp() {
+            // Load initial data (optional)
+            // loadAllCollets();
+            updateInfoPanel('Ready to query GeoServer. Configure settings and click "Load All Collets".');
+        }
+        
+        // Call initialization when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeApp();
+        });
+        
+        // Override the original loadColletsFromGeoServer to update point count
+        const originalLoadCollets = loadColletsFromGeoServer;
+        loadColletsFromGeoServer = async function(cqlFilter = null) {
+            const result = await originalLoadCollets(cqlFilter);
+            document.getElementById('point-count').textContent = `Total Points: ${markers.length}`;
+            return result;
+        };
+        
+        // Optional: Connect to your PostgreSQL/PostGIS database (legacy function)
+        async function loadPointsFromDatabase() {
+            try {
+                const response = await fetch('/api/collection-points');
+                const points = await response.json();
+                
+                // Clear existing markers
+                markers.forEach(marker => map.removeLayer(marker));
+                
+                // Add new markers from database
+                points.forEach(point => {
+                    const marker = createMarker(point);
+                    marker.bindPopup(`
+                        <h4>${point.name}</h4>
+                        <p>Type: ${point.type}</p>
+                        <p>Status: ${point.status}</p>
+                    `);
+                    marker.addTo(map);
+                });
+                
+            } catch (error) {
+                console.error('Error loading points:', error);
+            }
+        }
+    </script>
+</body>
+</html>

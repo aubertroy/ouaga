@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forages en direct - Teneurs en or (Au)</title>
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.Default.css" />
+
+  <style>
+    html, body, #map {
+      height: 100%;
+      margin: 0;
+    }
+
+    /* Panneau gauche (contrôles) */
+    .left-panel {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background: rgba(255, 255, 255, 0.95);
+      padding: 14px 18px;
+      border-radius: 10px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.2);
+      font-family: Arial, sans-serif;
+      z-index: 1000;
+      width: 260px;
+    }
+
+    .left-panel h3 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    label, input, button {
+      display: block;
+      margin-top: 8px;
+      width: 100%;
+    }
+
+    input[type="number"] {
+      padding: 4px;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 6px;
+      background-color: #2c7be5;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #1b5ec8;
+    }
+
+    /* Panneau de droite (statistiques) */
+    .stats-panel {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: rgba(255, 255, 255, 0.95);
+      padding: 14px 18px;
+      border-radius: 10px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.2);
+      font-family: Arial, sans-serif;
+      z-index: 1000;
+      width: 250px;
+    }
+
+    .stats-panel h3 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    #coords {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      background: rgba(255,255,255,0.8);
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      z-index: 1000;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="map"></div>
+
+  <!-- Panneau gauche -->
+  <div class="left-panel">
+    <h3>Forages - recherche (GeoServer - WFS)</h3>
+    <label for="cutoff">Teneur minimale (g/t Au):</label>
+    <input type="number" id="cutoff" value="0.5" step="0.1" min="0">
+    <button id="btnFilter">Afficher</button>
+    <div id="status" style="margin-top:10px; font-size: 0.9em; color: #333;"></div>
+    <hr>
+    <button id="btnColonnesdisponibles">Colonnes disponibles</button>
+    <hr>
+    <button id="btnTestGeoServer">Forages sans critères</button>
+    <hr>
+    <button id="btnForageWMS">Afficher Forage WMS</button>
+    <hr>
+    <button id="btnGetFeatureInfo">FeatureInfo</button>
+    <hr>
+    <button id="btntMapView">Réinitialiser la carte</button>
+  </div>
+  
+  <!-- Panneau de droite -->
+  <div class="stats-panel">
+    <h3>Statistiques</h3>
+    <div id="stats-content">
+      <p><b>Total:</b> --</p>
+      <p><b>Moyenne:</b> --</p>
+      <p><b>Min:</b> --</p>
+      <p><b>Max:</b> --</p>
+    </div>
+  </div>
+
+<div id="point-count">Total Points: 0</div>
+
+  <!-- Coordonnées -->
+  <div id="coords">Lat: ---, Lng: ---</div>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster/dist/leaflet.markercluster.js"></script>
+
+  <script src="/js/initmap.js" type="module"></script>
+  <script src="/js/config.js" type="module"></script>
+  <script src="/js/events.js" type="module"></script>
+  <script src="/js/utils.js" type="module"></script>
+  <script src="/js/au.js" type="module"></script>
+  <script src="/js/app.js" type="module"></script>
+  <script src="/js/efface.js" type="module"></script>
+  <script src="/js/forages.js" type="module"></script>
+  <script src="/js/afficher.js" type="module"></script>
+  <script src="/js/getfeatureinfo.js" type="module"></script>
+
+  <parameter name="filePath">/home/charles/siteweb/var/www/ouaga/js/app.js"
+</body>
+</html>
